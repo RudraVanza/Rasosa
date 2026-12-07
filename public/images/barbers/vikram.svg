@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <radialGradient id="g-vikram" cx="50%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#B88446" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#17171B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#g-vikram)"/>
+  <rect x="20" y="20" width="360" height="460" fill="none" stroke="#B88446" stroke-opacity="0.3" stroke-width="1"/>
+  <circle cx="200" cy="200" r="118" fill="none" stroke="#B88446" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+  <path d="M200 124c42 0 72 32 72 78 0 42-26 80-72 80s-72-38-72-80c0-46 30-78 72-78z" fill="#222228" stroke="#B88446" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M110 430c14-64 48-96 90-96s76 32 90 96" fill="#1D1D22" stroke="#B88446" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M168 336l32 34 32-34" fill="none" stroke="#B88446" stroke-width="2"/>
+  <text x="200" y="454" text-anchor="middle" fill="#F5F2EB" font-family="Georgia,serif" font-size="24" letter-spacing="6">VIKRAM</text>
+  <text x="200" y="474" text-anchor="middle" fill="#B88446" font-family="sans-serif" font-size="10" letter-spacing="4">JUNIOR BARBER</text>
+</svg>

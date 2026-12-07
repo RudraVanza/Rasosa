@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  /* Royal Cut Barbers — Dark Signature Palette (Default) */
+  --bg-primary: #0b0b0c;
+  --bg-elevated: #141417;
+  --bg-card: #1a1a1f;
+  --border-subtle: rgba(245, 242, 235, 0.1);
+  --border-gold: rgba(200, 155, 84, 0.35);
+
+  --text-primary: #f5f2eb;
+  --text-secondary: #b5afa3;
+  --text-muted: #7a756b;
+
+  --accent-gold: #c89b54;
+  --accent-gold-bright: #e0b46a;
+  --accent-copper: #b07443;
+  --accent-contrast: #0b0b0c;
+
+  --status-success: #45b37c;
+  --status-warning: #e0a64b;
+  --status-danger: #d95c5c;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f7f4ed;
+  --bg-elevated: #ffffff;
+  --bg-card: #efeae0;
+  --border-subtle: rgba(17, 17, 19, 0.1);
+  --border-gold: rgba(168, 120, 48, 0.35);
+
+  --text-primary: #141417;
+  --text-secondary: #4a4740;
+  --text-muted: #7a746a;
+
+  --accent-gold: #a87830;
+  --accent-gold-bright: #c89b54;
+  --accent-copper: #8c5830;
+  --accent-contrast: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--bg-primary);
+  --color-elevated: var(--bg-elevated);
+  --color-card: var(--bg-card);
+  --color-foreground: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-gold: var(--accent-gold);
+  --color-gold-bright: var(--accent-gold-bright);
+  --color-copper: var(--accent-copper);
+  --font-display: var(--font-cormorant);
+  --font-sans: var(--font-jakarta);
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+/* Accessibility: respect reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

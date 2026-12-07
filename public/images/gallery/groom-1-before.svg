@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="rg-groom-1-before" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#4B463F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1C1A18" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#rg-groom-1-before)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#7A756B" stroke-opacity="0.35"/>
+  <g transform="translate(400 265)" fill="none" stroke="#7A756B" stroke-width="2">
+    <circle r="115" stroke-opacity="0.35" stroke-dasharray="6 8"/>
+    <path d="M-65 30 C-70 -50, -35 -95, 0 -95 C35 -95, 70 -50, 65 30 C60 80, 32 108, 0 108 C-32 108, -60 80, -65 30 Z" fill="#262320"/>
+    <path d="M-74 -18 Q-20 -90 24 -76 Q72 -62 72 -10" stroke="#7A756B" stroke-width="2.5"/><path d="M-64 42 Q0 108 64 42" stroke="#7A756B" stroke-width="2.5" stroke-dasharray="4 4"/>
+  </g>
+  <text x="56" y="74" fill="#7A756B" font-family="sans-serif" font-size="14" letter-spacing="4">BEFORE · CONSULTATION</text>
+  <text x="400" y="520" text-anchor="middle" fill="#F5F2EB" font-family="Georgia,serif" font-size="28" letter-spacing="6">GROOM RITUAL</text>
+</svg>

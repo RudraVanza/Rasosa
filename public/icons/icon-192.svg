@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#0B0B0C"/>
+  <rect x="12" y="12" width="168" height="168" rx="32" fill="none" stroke="#C89B54" stroke-width="3" stroke-opacity="0.7"/>
+  <path d="M58 58 L134 134 M134 58 L58 134" stroke="#C89B54" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="56" cy="136" r="13" fill="none" stroke="#C89B54" stroke-width="6"/>
+  <circle cx="136" cy="136" r="13" fill="none" stroke="#C89B54" stroke-width="6"/>
+  <text x="96" y="42" text-anchor="middle" fill="#F5F2EB" font-family="Georgia,serif" font-size="16" font-weight="bold" letter-spacing="3">RCB</text>
+</svg>
